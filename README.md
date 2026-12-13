@@ -4,9 +4,9 @@ Tema oscuro de vidrio translúcido con acento verde **Jade** para aplicaciones Q
 (Dolphin, Ark, Kate, qBittorrent…). Todos los controles tienen el **mismo estilo**:
 borde fino de 1 px y esquinas redondeadas.
 
-| Botones | Listas y campos |
-|---|---|
-| ![Botones](screenshots/botones.png) | ![Entradas](screenshots/entradas.png) |
+| Botones | Listas y campos | Menú contextual |
+|---|---|---|
+| ![Botones](screenshots/botones.png) | ![Entradas](screenshots/entradas.png) | ![Menú](screenshots/menu.png) |
 
 ---
 

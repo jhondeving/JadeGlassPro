@@ -10,10 +10,10 @@ mirror_doc_tabs=false
 group_toolbar_buttons=false
 spread_progressbar=true
 composite=true
-menu_shadow_depth=7
+menu_shadow_depth=0
 menu_blur_radius=2
-spread_menuitems=true
-tooltip_shadow_depth=6
+spread_menuitems=false
+tooltip_shadow_depth=0
 scroll_width=12
 scroll_arrows=false
 scroll_min_extent=50
@@ -61,7 +61,7 @@ submenu_delay=250
 transient_groove=false
 tree_branch_line=false
 no_inactiveness=false
-reduce_menu_opacity=30
+reduce_menu_opacity=15
 
 [GeneralColors]
 window.color=#131b1a78
