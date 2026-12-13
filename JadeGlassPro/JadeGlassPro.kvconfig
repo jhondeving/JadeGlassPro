@@ -66,10 +66,10 @@ reduce_menu_opacity=15
 [GeneralColors]
 window.color=#131b1a78
 inactive.window.color=#0f161570
-base.color=#131b1a6e
-inactive.base.color=#10171666
-alt.base.color=#18242278
-inactive.alt.base.color=#141e1c6e
+base.color=#131b1a36
+inactive.base.color=#1017162e
+alt.base.color=#18242240
+inactive.alt.base.color=#141e1c36
 button.color=#22332f
 light.color=#4a665e
 mid.light.color=#3e5750
