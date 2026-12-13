@@ -1,0 +1,17 @@
+// Blur para JadeGlassPro en niri (requiere niri con background-effect).
+// Copia este bloque en ~/.config/niri/config.kdl y añade los app-id que quieras.
+window-rule {
+    match app-id="^kitty$"
+    match app-id=r#"^(org\.kde\.dolphin|dolphin|org\.kde\.ark|ark|kvantummanager|qt6ct|qt5ct)$"#
+
+    background-effect {
+        blur true
+        xray true
+        noise 0.035
+        saturation 0.86
+    }
+
+    border {
+        active-color "#72d8ae"
+    }
+}
