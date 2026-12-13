@@ -2,7 +2,7 @@
 // Copia este bloque en ~/.config/niri/config.kdl y añade los app-id que quieras.
 window-rule {
     match app-id="^kitty$"
-    match app-id=r#"^(org\.kde\.dolphin|dolphin|org\.kde\.ark|ark|kvantummanager|qt6ct|qt5ct)$"#
+    match app-id=r#"^(org\.kde\.dolphin|dolphin|org\.kde\.ark|ark|kvantummanager|qt6ct|qt5ct|org\.gnome\.Nautilus)$"#
 
     background-effect {
         blur true

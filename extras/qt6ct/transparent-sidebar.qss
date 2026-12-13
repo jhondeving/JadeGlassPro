@@ -1,0 +1,5 @@
+/* Hace transparente el panel lateral en diálogos de configuración KDE (Dolphin, Kate, etc.) */
+KPageListView,
+KPageListView > QWidget {
+    background-color: transparent;
+}

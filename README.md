@@ -51,7 +51,7 @@ En apps de KDE fuera de Plasma (Dolphin, Ark) añade en `~/.config/kdeglobals`:
 widgetStyle=kvantum
 ```
 
-## 3. Desenfoque (blur)
+## 3. Desenfoque (blur) y extras
 
 El tema es translúcido. El desenfoque lo pone el **compositor**:
 
@@ -59,6 +59,8 @@ El tema es translúcido. El desenfoque lo pone el **compositor**:
 - **niri:** copia la regla de [`extras/niri/jadeglass-blur.kdl`](extras/niri/jadeglass-blur.kdl)
   en tu `~/.config/niri/config.kdl`.
 - **Hyprland / otros:** activa el blur del compositor para las ventanas Qt.
+- **Sidebar transparente en diálogos KDE (qt6ct):** copia [`extras/qt6ct/transparent-sidebar.qss`](extras/qt6ct/transparent-sidebar.qss) a `~/.config/qt6ct/qss/` y actívalo en `qt6ct`.
+- **Estilo Jade a juego para GTK4 / Nautilus:** copia [`extras/gtk4/gtk.css`](extras/gtk4/gtk.css) a `~/.config/gtk-4.0/gtk.css`.
 
 ## 4. Complementos recomendados (opcional)
 

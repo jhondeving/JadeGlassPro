@@ -1,0 +1,74 @@
+/* Jade: acento verde coherente con Kvantum/niri (#72d8ae). */
+@define-color accent_color #72d8ae;
+@define-color accent_bg_color #3f9c7a;
+@define-color accent_fg_color #0d1312;
+@define-color window_bg_color rgba(19, 27, 26, 0.72);
+@define-color view_bg_color rgba(19, 27, 26, 0.45);
+@define-color headerbar_bg_color rgba(13, 19, 18, 0.55);
+@define-color headerbar_backdrop_color rgba(13, 19, 18, 0.45);
+@define-color sidebar_bg_color rgba(13, 19, 18, 0.52);
+@define-color sidebar_backdrop_color rgba(13, 19, 18, 0.42);
+@define-color sidebar_shade_color rgba(0, 0, 0, 0.15);
+@define-color sidebar_border_color rgba(255, 255, 255, 0.12);
+@define-color secondary_sidebar_bg_color rgba(13, 19, 18, 0.50);
+@define-color popover_bg_color rgba(18, 26, 25, 0.94);
+@define-color dialog_bg_color rgba(18, 26, 25, 0.92);
+
+:root {
+    --accent-color: #72d8ae;
+    --accent-bg-color: #3f9c7a;
+    --accent-fg-color: #0d1312;
+    --window-bg-color: rgba(19, 27, 26, 0.72);
+    --view-bg-color: rgba(19, 27, 26, 0.45);
+    --headerbar-bg-color: rgba(13, 19, 18, 0.55);
+    --headerbar-backdrop-color: rgba(13, 19, 18, 0.45);
+    --sidebar-bg-color: rgba(13, 19, 18, 0.52);
+    --sidebar-backdrop-color: rgba(13, 19, 18, 0.42);
+    --sidebar-border-color: rgba(255, 255, 255, 0.12);
+    --secondary-sidebar-bg-color: rgba(13, 19, 18, 0.50);
+    --popover-bg-color: rgba(18, 26, 25, 0.94);
+    --dialog-bg-color: rgba(18, 26, 25, 0.92);
+}
+
+/* Transparentar solo la ventana principal (no .background global, que afecta a los popovers). */
+window.background {
+    background-color: rgba(19, 27, 26, 0.72);
+}
+
+/* Evitar el recuadro oscuro alrededor de los menús emergentes */
+popover,
+popover.background {
+    background-color: transparent;
+}
+
+/* Sidebar de Nautilus (GNOME 47-51 / libadwaita) */
+.sidebar-pane,
+sidebar-pane,
+overlay-split-view > .sidebar-pane,
+navigation-split-view > .sidebar-pane,
+placessidebar,
+.navigation-sidebar {
+    background-color: rgba(13, 19, 18, 0.52);
+    background-image: none;
+}
+
+.navigation-sidebar row:selected,
+placessidebar row:selected {
+    background-color: rgba(33, 73, 60, 0.85);
+    border: 1px solid rgba(114, 216, 174, 0.65);
+    border-radius: 6px;
+}
+
+.navigation-sidebar row:hover:not(:selected),
+placessidebar row:hover:not(:selected) {
+    background-color: rgba(114, 216, 174, 0.12);
+    border-radius: 6px;
+}
+
+/* Menús emergentes (popover) con fondo legible y borde Jade */
+popover > contents,
+popover.menu > contents {
+    background-color: rgba(18, 26, 25, 0.94);
+    border: 1px solid rgba(114, 216, 174, 0.40);
+    border-radius: 10px;
+}
