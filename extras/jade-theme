@@ -4,7 +4,9 @@ import os, re, subprocess, sys
 
 HOME = os.path.expanduser("~")
 K = f"{HOME}/.config/Kvantum"
-SRC, DST = f"{K}/JadeGlassMac", f"{K}/JadeGlassPro"
+DST = f"{K}/JadeGlassPro"
+SRC = f"{K}/JadeGlassMac" if os.path.exists(f"{K}/JadeGlassMac/JadeGlassMac.svg") else DST
+SRC_NAME = "JadeGlassMac" if SRC.endswith("JadeGlassMac") else "JadeGlassPro"
 
 # nombre: (accent, accent_dark, accent_bg, win_hex, win_rgb, bar_rgb, btn_hex, btn_foc, btn_prs, dis_hex, icon_theme, fg_hex)
 PALETTES = {
@@ -80,7 +82,7 @@ def apply_kvantum(p):
         "jprogressfill": {"normal": (acc_bg, .92, acc, .90), "disabled": (acc_bg, .40, acc, .35)},
         "jscroll": {"normal": ("#e3ece6", .22, "#ffffff", .14), "focused": (acc, .55, acc, .80), "pressed": (acc, .85, acc, 1.0)},
     }
-    svg = open(f"{SRC}/JadeGlassMac.svg", encoding="utf-8").read()
+    svg = open(f"{SRC}/{SRC_NAME}.svg", encoding="utf-8").read()
     svg = re.sub(r'(<g id="j(btn|le|item|menu|frame|bar|dock|slider|progress|scroll|check|radio)[^"]*">.*?</g>\n?)', "", svg)
     H0, blocks, row = 800, [], 0
     for eid, states in els.items():
@@ -110,7 +112,7 @@ def apply_kvantum(p):
     svg = re.sub(r'height="800"', f'height="{Hn}"', svg, count=1).replace("</svg>", "\n".join(blocks) + "\n</svg>")
     open(f"{DST}/JadeGlassPro.svg", "w", encoding="utf-8").write(svg)
 
-    kv = open(f"{SRC}/JadeGlassMac.kvconfig", encoding="utf-8").read()
+    kv = open(f"{SRC}/{SRC_NAME}.kvconfig", encoding="utf-8").read()
     def sect(name, **kw):
         nonlocal kv
         m = re.search(rf"^\[{re.escape(name)}\]\n(.*?)(?=^\[|\Z)", kv, re.S | re.M)
