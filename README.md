@@ -61,6 +61,7 @@ El tema es translúcido. El desenfoque lo pone el **compositor**:
 - **Hyprland / otros:** activa el blur del compositor para las ventanas Qt.
 - **Sidebar transparente en diálogos KDE (qt6ct):** copia [`extras/qt6ct/transparent-sidebar.qss`](extras/qt6ct/transparent-sidebar.qss) a `~/.config/qt6ct/qss/` y actívalo en `qt6ct`.
 - **Estilo Jade a juego para GTK4 / Nautilus:** copia [`extras/gtk4/gtk.css`](extras/gtk4/gtk.css) a `~/.config/gtk-4.0/gtk.css`.
+- **Selector automático de paleta (`jade-theme`):** copia [`extras/jade-theme`](extras/jade-theme) a `~/.local/bin/jade-theme` (`chmod +x`) para cambiar entre `jade`, `azul`, `morado`, `rojo`, `naranja` y `mono` en Kvantum, GTK3/4, niri, Kitty e iconos de una sola vez (vía terminal o menú `rofi`).
 
 ## 4. Complementos recomendados (opcional)
 
